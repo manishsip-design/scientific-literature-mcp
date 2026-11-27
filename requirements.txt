@@ -1,0 +1,6 @@
+# Python 3.10 or newer. Tested with Python 3.13, fastmcp 4.2.6, httpx 0.28.1.
+fastmcp>=4.2,<5
+httpx>=0.27
+pypdf>=4.0
+python-dotenv>=1.0
+pytest>=8.0
